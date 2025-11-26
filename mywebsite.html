@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Rayman Mentigar</title>
+<link href="https://fonts.googleapis.com/css2?family=Open+Sans&display=swap" rel="stylesheet">
+<style>
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  body {
+    background-color: #121212;
+    font-family: 'Open Sans', sans-serif;
+    color: #90ee90;
+    line-height: 1.6;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    max-width: 800px;
+    margin: auto;
+  }
+  nav {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-bottom: 30px;
+    flex-wrap: wrap;
+  }
+  nav a {
+    color: #90ee90;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 8px 16px;
+    border-radius: 4px;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+  }
+  nav a:hover {
+    background-color: #2a2a2a;
+    transform: scale(1.05);
+  }
+  section {
+    margin-bottom: 40px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  @media(min-width: 600px) {
+    section {
+      flex-direction: row;
+      align-items: flex-start;
+    }
+  }
+  .image-container {
+    flex: 1;
+    margin-bottom: 20px;
+  }
+  .image-container img {
+    width: 100%;
+    max-width: 200px;
+    border-radius: 10px;
+    transition: transform 0.3s ease;
+  }
+  .image-container img:hover {
+    transform: scale(1.05);
+  }
+  .content {
+    flex: 2;
+    padding-left: 20px;
+    text-align: justify;
+  }
+  h2 {
+    margin-bottom: 15px;
+    color: #90ee90;
+    font-size: 1.8em;
+    transition: all 0.3s ease;
+  }
+  p {
+    font-size: 1em;
+  }
+</style>
+</head>
+<body>
+
+<nav>
+  <a href="#home">HOME</a>
+  <a href="#about">ABOUT</a>
+  <a href="#projects">PROJECTS</a>
+  <a href="#contacts">CONTACTS</a>
+</nav>
+
+<section id="home">
+  <div class="image-container">
+    <img src="image1.jpg" alt="Rayman Mentigar">
+  </div>
+  <div class="content">
+    <h2>Home</h2>
+    <p>My name is Rayman Mentigar, and I am a 30-year-old individual who was born on July 21, 1995. I have always taken pride in my Catholic faith, which plays an important role in my life and guides my values and decisions. Over the years, I have experienced many changes and growth, both personally and spiritually, which have shaped who I am today. I enjoy reflecting on my journey and looking forward to the future with hope and optimism.</p>
+  </div>
+</section>
+
+<section id="about">
+  <div class="image-container">
+    <img src="image2.jpg" alt="Rayman Mentigar">
+  </div>
+  <div class="content">
+    <h2>About</h2>
+    <p>I am currently working with Accenture as a Software Engineering Associate, a position I started on July 1, 2024, which has allowed me to develop and refine my technical skills and work experience. Alongside my current job, I have also considered customer service as an important skill, and since August 2022, I have handled various campaigns related to travel, food delivery, telecommunications, and gaming, which have helped me improve my communication and problem-solving abilities. Despite being employed, I have felt a sense of emptiness and unfulfillment, which has motivated me to pursue finishing my college education, as I believe it will give me a stronger sense of accomplishment and personal growth. In the past, I was an academic scholar at Jose Rizal University in 2015, but unfortunately, I was unable to complete my studies at that time because I did not meet the required grade average to continue my scholarship. Now, I have decided that it is the right moment for me to continue my education and fulfill my academic aspirations.</p>
+  </div>
+</section>
+
+<section id="projects">
+  <div class="content" style="flex:1;">
+    <h2>Projects</h2>
+    <p>I'm an irregular IT student, and my expertise lies elsewhere. Animation is not part of my specialized field of study. Information on this topic is therefore limited. Thanks for understanding.</p>
+  </div>
+</section>
+
+<section id="contacts">
+  <div class="content">
+    <h2>Contacts</h2>
+    <p>Need help? Let's talk:</p>
+    <p>Email: rayman.mentigar@my.jru.edu</p>
+    <p>Facebook: fb.com/ray</p>
+    <p>Phone number: 09092119681</p>
+  </div>
+</section>
+
+</body>
+</html>
